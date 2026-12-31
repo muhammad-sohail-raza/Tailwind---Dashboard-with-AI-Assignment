@@ -41,7 +41,7 @@ export default function App() {
       <Navbar openMenu={() => setOpen(true)} dark={dark} toggleDark={() => setDark(!dark)} query={query} setQuery={search} />
       <main className="mx-auto max-w-[1600px] space-y-6 p-4 md:p-8">
         <div className="flex flex-wrap items-end justify-between gap-4">
-          <div><h1 className="text-2xl font-semibold tracking-tight">{page === 'Dashboard' ? 'Welcome back, Sara' : page}</h1>
+          <div><h1 className="text-2xl font-semibold tracking-tight">{page === 'Dashboard' ? 'Welcome back, SOHAIL' : page}</h1>
             <p className="muted">{page === 'Dashboard' ? 'Here is how your store is doing.' : 'This section is ready for your content.'}</p></div>
           <div className="flex flex-wrap gap-2">
             <div className="flex rounded-full border border-slate-200 p-1 dark:border-slate-700">{Object.keys(ranges).map((r) => <button key={r} onClick={() => setRange(r)} className={`btn !rounded-full !px-2.5 !py-1 ${range === r ? 'primary' : ''}`}>{r}</button>)}</div>
